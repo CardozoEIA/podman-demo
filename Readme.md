@@ -108,13 +108,15 @@ http://localhost:8000/docs
 
 ## Evidencias / capturas del funcionamiento
 
-> _Agregar aquí capturas de pantalla mostrando:_
-> - `podman ps -a` con los contenedores corriendo
-> - Vista de `http://localhost:8000/docs` en el navegador
-> - Creación y listado de una tarea desde Swagger UI
+**Contenedores corriendo dentro del pod:**
+
+![Contenedores corriendo](./evidencias/01-contenedores-corriendo.png)
+
+**Documentación interactiva de la API (Swagger UI):**
+
+![Swagger UI](./evidencias/02-swagger-docs.png)
 
 ## Errores encontrados durante el desarrollo
-
 
 1. **`localhost` fallaba con "Connection reset"** — Podman rootless publica
    el puerto solo en IPv4; se resolvió forzando IPv4 con `curl -4`.
